@@ -1,172 +1,7 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T11:14:46.140448",
+  "last_updated": "2026-12-06T11:12:45.394622",
   "tracks": [
-    {
-      "track_id": "story_proof_1982365",
-      "jamendo_id": "1982365",
-      "pillar": "story_proof",
-      "title": "Abstract Ideas",
-      "artist_name": "DHDMusic",
-      "license_url": "http://creativecommons.org/licenses/by-nc/3.0/",
-      "duration": 114,
-      "downloaded_at": "2026-10-18T07:34:43.849419",
-      "file_path": "audio_library/story_proof/1982365.mp3"
-    },
-    {
-      "track_id": "story_proof_1886257",
-      "jamendo_id": "1886257",
-      "pillar": "story_proof",
-      "title": "Alone",
-      "artist_name": "Color Out",
-      "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
-      "duration": 245,
-      "downloaded_at": "2026-10-18T07:34:50.415312",
-      "file_path": "audio_library/story_proof/1886257.mp3"
-    },
-    {
-      "track_id": "story_proof_2124813",
-      "jamendo_id": "2124813",
-      "pillar": "story_proof",
-      "title": "African Vibe",
-      "artist_name": "DHDMusic",
-      "license_url": "http://creativecommons.org/licenses/by-nc/3.0/",
-      "duration": 121,
-      "downloaded_at": "2026-10-18T07:34:54.166699",
-      "file_path": "audio_library/story_proof/2124813.mp3"
-    },
-    {
-      "track_id": "story_proof_2137882",
-      "jamendo_id": "2137882",
-      "pillar": "story_proof",
-      "title": "Bad Intentions",
-      "artist_name": "Bessonn&amp;sa",
-      "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
-      "duration": 181,
-      "downloaded_at": "2026-10-18T07:34:59.586669",
-      "file_path": "audio_library/story_proof/2137882.mp3"
-    },
-    {
-      "track_id": "story_proof_1892110",
-      "jamendo_id": "1892110",
-      "pillar": "story_proof",
-      "title": "Dile Cuanto la Quiero",
-      "artist_name": "Igmar",
-      "license_url": "http://creativecommons.org/licenses/by/3.0/",
-      "duration": 174,
-      "downloaded_at": "2026-10-18T07:35:05.178014",
-      "file_path": "audio_library/story_proof/1892110.mp3"
-    },
-    {
-      "track_id": "hard_truth_682351",
-      "jamendo_id": "682351",
-      "pillar": "hard_truth",
-      "title": "Moon & Sun - Salt & Indigo",
-      "artist_name": "Moon & Sun",
-      "license_url": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
-      "duration": 198,
-      "downloaded_at": "2026-10-25T07:55:45.510399",
-      "file_path": "audio_library/hard_truth/682351.mp3"
-    },
-    {
-      "track_id": "hard_truth_1214596",
-      "jamendo_id": "1214596",
-      "pillar": "hard_truth",
-      "title": "Hold Me Tonight",
-      "artist_name": "JARA",
-      "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
-      "duration": 184,
-      "downloaded_at": "2026-10-25T07:55:48.731052",
-      "file_path": "audio_library/hard_truth/1214596.mp3"
-    },
-    {
-      "track_id": "hard_truth_2004479",
-      "jamendo_id": "2004479",
-      "pillar": "hard_truth",
-      "title": "1. Intermezzo / Allegro",
-      "artist_name": "Michał Jałochowski",
-      "license_url": "http://creativecommons.org/licenses/by-nc/3.0/",
-      "duration": 300,
-      "downloaded_at": "2026-10-25T07:55:53.654466",
-      "file_path": "audio_library/hard_truth/2004479.mp3"
-    },
-    {
-      "track_id": "hard_truth_2163419",
-      "jamendo_id": "2163419",
-      "pillar": "hard_truth",
-      "title": "Club Future House",
-      "artist_name": "MokkaMusic",
-      "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
-      "duration": 163,
-      "downloaded_at": "2026-10-25T07:55:56.620567",
-      "file_path": "audio_library/hard_truth/2163419.mp3"
-    },
-    {
-      "track_id": "hard_truth_1864256",
-      "jamendo_id": "1864256",
-      "pillar": "hard_truth",
-      "title": "Channeling",
-      "artist_name": "MauMouse",
-      "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
-      "duration": 130,
-      "downloaded_at": "2026-10-25T07:55:58.637483",
-      "file_path": "audio_library/hard_truth/1864256.mp3"
-    },
-    {
-      "track_id": "reframe_1234661",
-      "jamendo_id": "1234661",
-      "pillar": "reframe",
-      "title": "Waves",
-      "artist_name": "studyBreak",
-      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "duration": 252,
-      "downloaded_at": "2026-10-25T07:56:13.604734",
-      "file_path": "audio_library/reframe/1234661.mp3"
-    },
-    {
-      "track_id": "reframe_2258683",
-      "jamendo_id": "2258683",
-      "pillar": "reframe",
-      "title": "Soothing Wind Energy I Free Background Music I Free Music Lab Release",
-      "artist_name": "Free Music Lab",
-      "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
-      "duration": 292,
-      "downloaded_at": "2026-10-25T07:56:18.456328",
-      "file_path": "audio_library/reframe/2258683.mp3"
-    },
-    {
-      "track_id": "reframe_2230315",
-      "jamendo_id": "2230315",
-      "pillar": "reframe",
-      "title": "Wanting and Waiting",
-      "artist_name": "Occasionally Humans",
-      "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
-      "duration": 240,
-      "downloaded_at": "2026-11-01T09:54:06.061176",
-      "file_path": "audio_library/reframe/2230315.mp3"
-    },
-    {
-      "track_id": "reframe_1833805",
-      "jamendo_id": "1833805",
-      "pillar": "reframe",
-      "title": "Beautiful Lounge",
-      "artist_name": "Sergey Gulevich",
-      "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
-      "duration": 144,
-      "downloaded_at": "2026-11-01T09:54:09.371939",
-      "file_path": "audio_library/reframe/1833805.mp3"
-    },
-    {
-      "track_id": "reframe_2068038",
-      "jamendo_id": "2068038",
-      "pillar": "reframe",
-      "title": "Tana Mao (feat Katya Zlobina)",
-      "artist_name": "So Far As I Know",
-      "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
-      "duration": 254,
-      "downloaded_at": "2026-11-01T09:54:15.080454",
-      "file_path": "audio_library/reframe/2068038.mp3"
-    },
     {
       "track_id": "reframe_1830957",
       "jamendo_id": "1830957",
@@ -287,61 +122,6 @@
       "duration": 297,
       "downloaded_at": "2026-11-08T09:43:16.217126",
       "file_path": "audio_library/hard_truth/1642847.mp3"
-    },
-    {
-      "track_id": "tactical_1490284",
-      "jamendo_id": "1490284",
-      "pillar": "tactical",
-      "title": "Sour Theme",
-      "artist_name": "SRB",
-      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "duration": 216,
-      "downloaded_at": "2026-11-08T09:43:22.355614",
-      "file_path": "audio_library/tactical/1490284.mp3"
-    },
-    {
-      "track_id": "tactical_1535253",
-      "jamendo_id": "1535253",
-      "pillar": "tactical",
-      "title": "Subatomic",
-      "artist_name": "iNDEX",
-      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-      "duration": 309,
-      "downloaded_at": "2026-11-08T09:43:31.818323",
-      "file_path": "audio_library/tactical/1535253.mp3"
-    },
-    {
-      "track_id": "tactical_1656176",
-      "jamendo_id": "1656176",
-      "pillar": "tactical",
-      "title": "Background Ambiemt Glitch Loop 2",
-      "artist_name": "DHDMusic",
-      "license_url": "http://creativecommons.org/licenses/by-nc/3.0/",
-      "duration": 19,
-      "downloaded_at": "2026-11-08T09:43:33.122863",
-      "file_path": "audio_library/tactical/1656176.mp3"
-    },
-    {
-      "track_id": "tactical_1411145",
-      "jamendo_id": "1411145",
-      "pillar": "tactical",
-      "title": "Raga 2",
-      "artist_name": "XOs",
-      "license_url": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
-      "duration": 168,
-      "downloaded_at": "2026-11-08T09:43:37.473492",
-      "file_path": "audio_library/tactical/1411145.mp3"
-    },
-    {
-      "track_id": "tactical_1487951",
-      "jamendo_id": "1487951",
-      "pillar": "tactical",
-      "title": "Ambient",
-      "artist_name": "Yuriy Shishlov",
-      "license_url": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
-      "duration": 102,
-      "downloaded_at": "2026-11-08T09:43:40.632398",
-      "file_path": "audio_library/tactical/1487951.mp3"
     },
     {
       "track_id": "hard_truth_2040935",
@@ -650,6 +430,226 @@
       "duration": 154,
       "downloaded_at": "2026-11-22T10:31:48.729255",
       "file_path": "audio_library/story_proof/2329989.mp3"
+    },
+    {
+      "track_id": "hard_truth_2330945",
+      "jamendo_id": "2330945",
+      "pillar": "hard_truth",
+      "title": "Feelings",
+      "artist_name": "Kirill Kharchenko",
+      "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+      "duration": 144,
+      "downloaded_at": "2026-12-06T11:10:38.519762",
+      "file_path": "audio_library/hard_truth/2330945.mp3"
+    },
+    {
+      "track_id": "hard_truth_2023645",
+      "jamendo_id": "2023645",
+      "pillar": "hard_truth",
+      "title": "An Ending",
+      "artist_name": "DHDMusic",
+      "license_url": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "duration": 150,
+      "downloaded_at": "2026-12-06T11:10:43.541231",
+      "file_path": "audio_library/hard_truth/2023645.mp3"
+    },
+    {
+      "track_id": "hard_truth_1942087",
+      "jamendo_id": "1942087",
+      "pillar": "hard_truth",
+      "title": "Heroic",
+      "artist_name": "BeardMusicStock",
+      "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+      "duration": 132,
+      "downloaded_at": "2026-12-06T11:10:48.199029",
+      "file_path": "audio_library/hard_truth/1942087.mp3"
+    },
+    {
+      "track_id": "hard_truth_2140682",
+      "jamendo_id": "2140682",
+      "pillar": "hard_truth",
+      "title": "IN THIS DARK",
+      "artist_name": "LEEAAV",
+      "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+      "duration": 201,
+      "downloaded_at": "2026-12-06T11:10:54.591207",
+      "file_path": "audio_library/hard_truth/2140682.mp3"
+    },
+    {
+      "track_id": "hard_truth_1803587",
+      "jamendo_id": "1803587",
+      "pillar": "hard_truth",
+      "title": "Newport",
+      "artist_name": "Samie Bower",
+      "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+      "duration": 175,
+      "downloaded_at": "2026-12-06T11:11:00.038782",
+      "file_path": "audio_library/hard_truth/1803587.mp3"
+    },
+    {
+      "track_id": "tactical_1522580",
+      "jamendo_id": "1522580",
+      "pillar": "tactical",
+      "title": "Mirage",
+      "artist_name": "Ad Libitum",
+      "license_url": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "duration": 427,
+      "downloaded_at": "2026-12-06T11:11:11.297518",
+      "file_path": "audio_library/tactical/1522580.mp3"
+    },
+    {
+      "track_id": "tactical_1549",
+      "jamendo_id": "1549",
+      "pillar": "tactical",
+      "title": "01zu.gratgrat",
+      "artist_name": "01zu",
+      "license_url": "http://creativecommons.org/licenses/by-nc-sa/2.0/fr/",
+      "duration": 227,
+      "downloaded_at": "2026-12-06T11:11:16.891596",
+      "file_path": "audio_library/tactical/1549.mp3"
+    },
+    {
+      "track_id": "tactical_1502537",
+      "jamendo_id": "1502537",
+      "pillar": "tactical",
+      "title": "Detachment from reality",
+      "artist_name": "Anginc",
+      "license_url": "http://creativecommons.org/licenses/by-nc-sa/3.0/",
+      "duration": 291,
+      "downloaded_at": "2026-12-06T11:11:25.334286",
+      "file_path": "audio_library/tactical/1502537.mp3"
+    },
+    {
+      "track_id": "tactical_1445184",
+      "jamendo_id": "1445184",
+      "pillar": "tactical",
+      "title": "The Sun",
+      "artist_name": "Amoebacrew",
+      "license_url": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "duration": 168,
+      "downloaded_at": "2026-12-06T11:11:31.060076",
+      "file_path": "audio_library/tactical/1445184.mp3"
+    },
+    {
+      "track_id": "tactical_1535251",
+      "jamendo_id": "1535251",
+      "pillar": "tactical",
+      "title": "70s,90s-next stop everywhere",
+      "artist_name": "iNDEX",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "duration": 259,
+      "downloaded_at": "2026-12-06T11:11:39.297405",
+      "file_path": "audio_library/tactical/1535251.mp3"
+    },
+    {
+      "track_id": "reframe_1699873",
+      "jamendo_id": "1699873",
+      "pillar": "reframe",
+      "title": "Djendjin - Lucioles",
+      "artist_name": "Djendjin",
+      "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+      "duration": 154,
+      "downloaded_at": "2026-12-06T11:11:44.657795",
+      "file_path": "audio_library/reframe/1699873.mp3"
+    },
+    {
+      "track_id": "reframe_1279695",
+      "jamendo_id": "1279695",
+      "pillar": "reframe",
+      "title": "James Russell - Infinity Relax",
+      "artist_name": "James Russell",
+      "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+      "duration": 304,
+      "downloaded_at": "2026-12-06T11:11:53.098509",
+      "file_path": "audio_library/reframe/1279695.mp3"
+    },
+    {
+      "track_id": "reframe_1718363",
+      "jamendo_id": "1718363",
+      "pillar": "reframe",
+      "title": "Spirit of the Earth",
+      "artist_name": "SONIC MYSTERY",
+      "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+      "duration": 133,
+      "downloaded_at": "2026-12-06T11:11:57.820942",
+      "file_path": "audio_library/reframe/1718363.mp3"
+    },
+    {
+      "track_id": "reframe_1776254",
+      "jamendo_id": "1776254",
+      "pillar": "reframe",
+      "title": "Dreamscape 1",
+      "artist_name": "Solxis",
+      "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+      "duration": 295,
+      "downloaded_at": "2026-12-06T11:12:06.374349",
+      "file_path": "audio_library/reframe/1776254.mp3"
+    },
+    {
+      "track_id": "reframe_1764521",
+      "jamendo_id": "1764521",
+      "pillar": "reframe",
+      "title": "Meditation",
+      "artist_name": "MusicalWave",
+      "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+      "duration": 316,
+      "downloaded_at": "2026-12-06T11:12:15.643253",
+      "file_path": "audio_library/reframe/1764521.mp3"
+    },
+    {
+      "track_id": "story_proof_2330946",
+      "jamendo_id": "2330946",
+      "pillar": "story_proof",
+      "title": "Broken Heart",
+      "artist_name": "Kirill Kharchenko",
+      "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+      "duration": 183,
+      "downloaded_at": "2026-12-06T11:12:24.692242",
+      "file_path": "audio_library/story_proof/2330946.mp3"
+    },
+    {
+      "track_id": "story_proof_2011814",
+      "jamendo_id": "2011814",
+      "pillar": "story_proof",
+      "title": "A Fresh Vision",
+      "artist_name": "LEXMusic",
+      "license_url": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "duration": 151,
+      "downloaded_at": "2026-12-06T11:12:29.654867",
+      "file_path": "audio_library/story_proof/2011814.mp3"
+    },
+    {
+      "track_id": "story_proof_2002194",
+      "jamendo_id": "2002194",
+      "pillar": "story_proof",
+      "title": "Accepting Challenges",
+      "artist_name": "DHDMusic",
+      "license_url": "http://creativecommons.org/licenses/by-nc/3.0/",
+      "duration": 132,
+      "downloaded_at": "2026-12-06T11:12:34.185298",
+      "file_path": "audio_library/story_proof/2002194.mp3"
+    },
+    {
+      "track_id": "story_proof_2006249",
+      "jamendo_id": "2006249",
+      "pillar": "story_proof",
+      "title": "Runaway Mustang",
+      "artist_name": "The Devil Music Co.",
+      "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+      "duration": 199,
+      "downloaded_at": "2026-12-06T11:12:40.352024",
+      "file_path": "audio_library/story_proof/2006249.mp3"
+    },
+    {
+      "track_id": "story_proof_1981752",
+      "jamendo_id": "1981752",
+      "pillar": "story_proof",
+      "title": "Quatro Paredes",
+      "artist_name": "heiwr",
+      "license_url": "http://creativecommons.org/licenses/by-nc-nd/3.0/",
+      "duration": 152,
+      "downloaded_at": "2026-12-06T11:12:45.392327",
+      "file_path": "audio_library/story_proof/1981752.mp3"
     }
   ]
 }
