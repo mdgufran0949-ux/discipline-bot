@@ -1,60 +1,59 @@
 # DisciplineFuel — Review Report
-Generated: 2026-12-09 17:37
+Generated: 2026-12-10 19:14
 
 ## System Health
-- Last competitor fetch: 2026-12-08T15:14 ✅
-- Last IG metrics fetch: 2026-12-09T17:37 ✅
+- Last competitor fetch: 2026-12-10T19:10 ✅
+- Last IG metrics fetch: 2026-12-10T19:14 ✅
 - IG hashtag quota used (7d): 10 / 30 ✅
 - Consecutive failed competitor fetches: 0
 
 ## Trend (Last 7 Runs)
 | Date       | Our Avg | Niche Avg | Carousel% |
 |------------|---------|-----------|-----------|
-| 2026-11-23 | 0 | 28,535 | 12% |
 | 2026-11-24 | 0 | 24,820 | 10% |
 | 2026-12-03 | 0 | 33,460 | 12% |
 | 2026-12-04 | 0 | 33,460 | 12% |
 | 2026-12-06 | 0 | 67,276 | 11% |
 | 2026-12-07 | 0 | 67,276 | 11% |
 | 2026-12-08 | 0 | 37,796 | 11% |
+| 2026-12-09 | 0 | 37,796 | 11% |
 
 ## What Changed Today
 - Format mix: unchanged (image 9%, carousel 11%)
-- No significant changes this run (system is stable)
 
 ## What We Learned From Competitors
-- Scanned hashtags: selfimprovementtips, stoicmindset, discipline, selfdiscipline, disciplinequotes
+- Scanned hashtags: discipline, selfdiscipline, disciplinequotes, mentality, mindsetmatters
 - Posts analyzed: 50
-- Niche benchmark: 37,796 avg engagement | Our avg: 0 | Gap: -100%
+- Niche benchmark: 24,435 avg engagement | Our avg: 0 | Gap: -100%
 - Top hooks trending in niche:
-  1. "9 Strange Japanese Habits That May Seem Silly, But Actually Work..."
-  2. "Dark Manipulation: How to See It Before It Traps You 🎭🕸️🕊️"
-  3. "Treat every ordinary moment like it matters."
-  4. "Stay Hydrated folks 🚀"
-  5. "You only have 57 days, do this right now ⬇️"
-- Hot power words: feel, old, want, things, instead, real, never, follow
+  1. "Treat every ordinary moment like it matters."
+  2. "David Goggins, born on February 17, 1975, in Buffalo, New York, is widely recognized as on"
+  3. "Talent can take a player far."
+  4. "remember We’re Literally  just on a floating rock and most the things you’re worried about"
+  5. "Ganar o perder depende de muchas cosas, sí, pero la actitud con la que afrontas la vida y "
+- Hot power words: follow, never, day, his, life, self, people, time
 - Dominant quote structure: **statement**
-- Dominant media type: **CAROUSEL_ALBUM (54%)**
+- Dominant media type: **CAROUSEL_ALBUM (56%)**
 - Caption length sweet spot: long
 
 ## Top Creator Leaderboard (Niche Leaders We're Learning From)
 | Creator | Avg Engagement | Appearances | Style | Length | Best Hook |
 |---------|---------------|-------------|-------|--------|-----------|
 | @? | 78,112 | 4 | statement | long | "Most people want a different life." |
+| @? | 68,388 | 2 | contrast | long | "Treat every ordinary moment like it matters." |
 | @? | 27,761 | 20 | statement | long | "There are 12 weeks left in 2025." |
 | @? | 17,852 | 13 | statement | medium | "Follow selfelevatepro for daily discipline" |
 | @? | 15,790 | 4 | statement | long | "Average Natural 🇮🇳 Aesthetics 🧬 🦍" |
 | @? | 13,407 | 6 | statement | long | "Let me tell you something that most men refuse to accept—" |
 | @? | 11,960 | 4 | contrast | long | "The life that transforms you is built in disciplined limits," |
-| @? | 11,344 | 12 | command | long | "Save this post as a guide and share it with a friend ✅" |
-| @? | 10,968 | 8 | question | long | "Do you think people are actually lazy… or just overwhelmed?" |
+| @? | 11,580 | 2 | statement | long | "The results are visible." |
 
 ## Hook Adoption (Did We Use the Learnings?)
-- 6 / 20 recent posts used trending power-words (30%) ⚠️
-  - ✅ "66 days is the average time it takes to trade comfort for growth, but ..." (words: time)
-  - ✅ "66 days is the average time it takes to notice the gap between comfort..." (words: time)
-  - ⚠️ "66 days of consistent effort can rewire your mindset for growth over c..."
-  - ⚠️ "there is a moment every day when we choose comfort over growth, and it..."
+- 14 / 20 recent posts used trending power-words (70%) ✅
+  - ✅ "66 days of consistent effort can rewire your mindset for growth over c..." (words: day)
+  - ✅ "there is a moment every day when we choose comfort over growth, and it..." (words: day)
+  - ⚠️ "is comfort your excuse?"
+  - ⚠️ "grown not comforted."
 
 ## What the LLM Saw Last Run (Prompt Hints)
 _(not yet generated — will appear after first pipeline run)_
@@ -70,10 +69,10 @@ _(not yet generated — will appear after first pipeline run)_
 | Posts scored     | 271     | —          |
 | Avg score        | 1.2   | —          |
 | High performers  | 0       | —          |
-| Avg engagement   | 1   | 37,796      | -100% |
+| Avg engagement   | 1   | 24,435      | -100% |
 
 ## Next Actions (Auto-applied)
-- Quote generator biased toward: **contrast, statement** structures
+- Quote generator biased toward: **contrast, pain_driven** structures
 - Carousel ratio set to 11%
 - 5 trending hooks injected into next LLM prompts
 
@@ -100,7 +99,7 @@ Not enough measured data yet. Need at least 10 measured posts (have 0).
 - Replies sent today: **0**
 - @mention replies (all time): 0
 - Posts with reply activity: 1
-- Last cycle ran: 2026-12-09T01:40
+- Last cycle ran: 2026-12-10T06:05
 
 ---
 *Auto-generated by DisciplineFuel self-improvement loop*
