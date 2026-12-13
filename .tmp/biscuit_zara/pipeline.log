@@ -14,9 +14,9 @@
 [biscuit_zara] Review complete.
 [1] Fetching trending kids topics...
 Scanning YouTube kids hashtags...
-  [#kidslearning] 6 titles
-  [#nurseryrhymes] 1 titles
-  [#animalsforchildren] 10 titles
+  [#kidslearning] 8 titles
+  [#nurseryrhymes] 2 titles
+  [#animalsforchildren] 12 titles
 Checking Google Trends...
 
 [OK] Best kids topic: Animal Sounds for toddler| forest animals song for Children and Kids | KLVWild Nursery Rhymes
@@ -45,7 +45,6 @@ Checking Google Trends...
 
   [ERROR] Topic failed: Script generation failed on all providers: Error code: 410
 
-  [SKIP] Duplicate topic: Lets Go | Learn To Count | Nursery Rhymes & Kids Songs | NuNu Tv #kidslearning #childrensongs
 
 ───────────────────────────────────────────────────────
   Topic: ABC Song  Alphabet Practice | AZ Uppercase & Lowercase | Easy ABC Learning for Kids
@@ -88,18 +87,18 @@ Checking Google Trends...
 
 
 ───────────────────────────────────────────────────────
-  Topic: 15 Animal Names in English | Fun Learning Animals for Preschool Kids | Baby Zuzu World
-  Series: standalone | Category: animals
+  Topic: Bingo Went Over The Mountain | Nursery Rhymes & Kids Songs | Happy Tots #nurseryrhymes #toddlersongs
+  Series: standalone | Category: stories
 ───────────────────────────────────────────────────────
 
 [2] Generating script...
-  [TOPIC] Cleaned: 'Fun Learning Animals for Preschool Kids'
-  [hook] Style: countdown
+  [TOPIC] Cleaned: 'Bingo Went Over The Mountain'
+  [hook] Style: challenge
   [RETRY] Attempt 1 failed (Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.), retrying...
   [RETRY] Attempt 1 failed (Error code: 410), retrying...
   [RETRY] Script generation failed (Script generation failed on all providers: Error code: 410), retrying in 5s...
-  [TOPIC] Cleaned: 'Fun Learning Animals for Preschool Kids'
-  [hook] Style: countdown
+  [TOPIC] Cleaned: 'Bingo Went Over The Mountain'
+  [hook] Style: challenge
   [RETRY] Attempt 1 failed (Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.), retrying...
   [RETRY] Attempt 1 failed (Error code: 410), retrying...
   [FAIL] Script generation: Script generation failed on all providers: Error code: 410
@@ -128,6 +127,26 @@ Checking Google Trends...
 
 
 ───────────────────────────────────────────────────────
+  Topic: Learn Colors (Colours) with Stacking Blocks  | Fun Baby & Toddler Learning with Lucas #shorts
+  Series: standalone | Category: colors
+───────────────────────────────────────────────────────
+
+[2] Generating script...
+  [TOPIC] Cleaned: 'Learn Colors Colours with Stacking Blocks'
+  [hook] Style: adventure
+  [RETRY] Attempt 1 failed (Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.), retrying...
+  [RETRY] Attempt 1 failed (Error code: 410), retrying...
+  [RETRY] Script generation failed (Script generation failed on all providers: Error code: 410), retrying in 5s...
+  [TOPIC] Cleaned: 'Learn Colors Colours with Stacking Blocks'
+  [hook] Style: adventure
+  [RETRY] Attempt 1 failed (Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.), retrying...
+  [RETRY] Attempt 1 failed (Error code: 410), retrying...
+  [FAIL] Script generation: Script generation failed on all providers: Error code: 410
+
+  [ERROR] Topic failed: Script generation failed on all providers: Error code: 410
+
+
+───────────────────────────────────────────────────────
   Topic: Learning Vowels and Colors Fun Way #shorts #kidslearning #kids #preschool
   Series: standalone | Category: colors
 ───────────────────────────────────────────────────────
@@ -148,18 +167,18 @@ Checking Google Trends...
 
 
 ───────────────────────────────────────────────────────
-  Topic: Learn Animal Names & Sounds! Wild Animals Song for Toddlers
-  Series: standalone | Category: animals
+  Topic: Learn Colors  |  Colours For Toddlers & Kids | Toddler Learning Videos #shorts
+  Series: standalone | Category: colors
 ───────────────────────────────────────────────────────
 
 [2] Generating script...
-  [TOPIC] Cleaned: 'Learn Animal Names Sounds Wild Animals Song for Toddlers'
-  [hook] Style: question
+  [TOPIC] Cleaned: 'Colours For Toddlers Kids'
+  [hook] Style: story
   [RETRY] Attempt 1 failed (Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.), retrying...
   [RETRY] Attempt 1 failed (Error code: 410), retrying...
   [RETRY] Script generation failed (Script generation failed on all providers: Error code: 410), retrying in 5s...
-  [TOPIC] Cleaned: 'Learn Animal Names Sounds Wild Animals Song for Toddlers'
-  [hook] Style: question
+  [TOPIC] Cleaned: 'Colours For Toddlers Kids'
+  [hook] Style: story
   [RETRY] Attempt 1 failed (Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.), retrying...
   [RETRY] Attempt 1 failed (Error code: 410), retrying...
   [FAIL] Script generation: Script generation failed on all providers: Error code: 410
@@ -168,18 +187,18 @@ Checking Google Trends...
 
 
 ───────────────────────────────────────────────────────
-  Topic: The Lion Family | Learn Animal Family Names | Preschool Learning | Kids Educational Video
+  Topic: Learn Animals Name for kids &  toddlers #animals #kidslearning #toddlerlearning #shorts
   Series: standalone | Category: animals
 ───────────────────────────────────────────────────────
 
 [2] Generating script...
-  [TOPIC] Cleaned: 'Learn Animal Family Names'
-  [hook] Style: question
+  [TOPIC] Cleaned: 'Learn Animals Name for kids toddlers'
+  [hook] Style: countdown
   [RETRY] Attempt 1 failed (Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.), retrying...
   [RETRY] Attempt 1 failed (Error code: 410), retrying...
   [RETRY] Script generation failed (Script generation failed on all providers: Error code: 410), retrying in 5s...
-  [TOPIC] Cleaned: 'Learn Animal Family Names'
-  [hook] Style: question
+  [TOPIC] Cleaned: 'Learn Animals Name for kids toddlers'
+  [hook] Style: countdown
   [RETRY] Attempt 1 failed (Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.), retrying...
   [RETRY] Attempt 1 failed (Error code: 410), retrying...
   [FAIL] Script generation: Script generation failed on all providers: Error code: 410
