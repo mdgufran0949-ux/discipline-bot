@@ -15,7 +15,7 @@
 [1] Fetching trending kids topics...
 Scanning YouTube kids hashtags...
   [#kidslearning] 8 titles
-  [#nurseryrhymes] 2 titles
+  [#nurseryrhymes] 1 titles
   [#animalsforchildren] 12 titles
 Checking Google Trends...
 
@@ -39,27 +39,6 @@ Checking Google Trends...
   [RETRY] Script generation failed (Script generation failed on all providers: Error code: 410), retrying in 5s...
   [TOPIC] Cleaned: 'forest animals song for Children and Kids'
   [hook] Style: countdown
-  [RETRY] Attempt 1 failed (Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.), retrying...
-  [RETRY] Attempt 1 failed (Error code: 410), retrying...
-  [FAIL] Script generation: Script generation failed on all providers: Error code: 410
-
-  [ERROR] Topic failed: Script generation failed on all providers: Error code: 410
-
-  [SKIP] Duplicate topic: Lets Go | Learn To Count | Nursery Rhymes & Kids Songs | NuNu Tv #kidslearning #childrensongs
-
-───────────────────────────────────────────────────────
-  Topic: Yum Its Red | Rainbow Popsicle Song | NuNu Tv Nursery Rhymes & Kids Songs
-  Series: standalone | Category: science
-───────────────────────────────────────────────────────
-
-[2] Generating script...
-  [TOPIC] Cleaned: 'NuNu Tv Nursery Rhymes Kids Songs'
-  [hook] Style: challenge
-  [RETRY] Attempt 1 failed (Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.), retrying...
-  [RETRY] Attempt 1 failed (Error code: 410), retrying...
-  [RETRY] Script generation failed (Script generation failed on all providers: Error code: 410), retrying in 5s...
-  [TOPIC] Cleaned: 'NuNu Tv Nursery Rhymes Kids Songs'
-  [hook] Style: challenge
   [RETRY] Attempt 1 failed (Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.), retrying...
   [RETRY] Attempt 1 failed (Error code: 410), retrying...
   [FAIL] Script generation: Script generation failed on all providers: Error code: 410
@@ -126,6 +105,7 @@ Checking Google Trends...
 
   [ERROR] Topic failed: Script generation failed on all providers: Error code: 410
 
+  [SKIP] Duplicate topic: Animal Learning Game for Toddlers | Animals for Kids #shorts #farmanimals #kktv
 
 ───────────────────────────────────────────────────────
   Topic: Learn Colors (Colours) with Stacking Blocks  | Fun Baby & Toddler Learning with Lucas #shorts
@@ -168,6 +148,26 @@ Checking Google Trends...
 
 
 ───────────────────────────────────────────────────────
+  Topic: Ten Wild Animals Song for Kids  | Learn Animal Names with 3D Cartoon Animals | BOO BOO
+  Series: standalone | Category: animals
+───────────────────────────────────────────────────────
+
+[2] Generating script...
+  [TOPIC] Cleaned: 'Learn Animal Names with 3D Cartoon Animals'
+  [hook] Style: wow_fact
+  [RETRY] Attempt 1 failed (Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.), retrying...
+  [RETRY] Attempt 1 failed (Error code: 410), retrying...
+  [RETRY] Script generation failed (Script generation failed on all providers: Error code: 410), retrying in 5s...
+  [TOPIC] Cleaned: 'Learn Animal Names with 3D Cartoon Animals'
+  [hook] Style: wow_fact
+  [RETRY] Attempt 1 failed (Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.), retrying...
+  [RETRY] Attempt 1 failed (Error code: 410), retrying...
+  [FAIL] Script generation: Script generation failed on all providers: Error code: 410
+
+  [ERROR] Topic failed: Script generation failed on all providers: Error code: 410
+
+
+───────────────────────────────────────────────────────
   Topic: Learn Animals Name for kids &  toddlers #animals #kidslearning #toddlerlearning #shorts
   Series: standalone | Category: animals
 ───────────────────────────────────────────────────────
@@ -188,18 +188,18 @@ Checking Google Trends...
 
 
 ───────────────────────────────────────────────────────
-  Topic: Ten Wild Animals Song for Kids  | Learn Animal Names with 3D Cartoon Animals | BOO BOO
+  Topic: wild animals names for kids /   Learn forest animals names in english/Yo-yo kids Educational video
   Series: standalone | Category: animals
 ───────────────────────────────────────────────────────
 
 [2] Generating script...
-  [TOPIC] Cleaned: 'Learn Animal Names with 3D Cartoon Animals'
-  [hook] Style: wow_fact
+  [TOPIC] Cleaned: 'wild animals names for kids Learn forest animals names in english Yo-yo kids Educational video'
+  [hook] Style: story
   [RETRY] Attempt 1 failed (Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.), retrying...
   [RETRY] Attempt 1 failed (Error code: 410), retrying...
   [RETRY] Script generation failed (Script generation failed on all providers: Error code: 410), retrying in 5s...
-  [TOPIC] Cleaned: 'Learn Animal Names with 3D Cartoon Animals'
-  [hook] Style: wow_fact
+  [TOPIC] Cleaned: 'wild animals names for kids Learn forest animals names in english Yo-yo kids Educational video'
+  [hook] Style: story
   [RETRY] Attempt 1 failed (Error code: 404 - The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.), retrying...
   [RETRY] Attempt 1 failed (Error code: 410), retrying...
   [FAIL] Script generation: Script generation failed on all providers: Error code: 410
