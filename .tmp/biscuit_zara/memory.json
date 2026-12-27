@@ -43,7 +43,7 @@
         "yt_watchtime_min": 0,
         "yt_ctr": 0,
         "score": 0.01,
-        "fetched_at": "2026-12-26T10:46:13.860190"
+        "fetched_at": "2026-12-27T10:52:39.853032"
       }
     },
     {
@@ -87,7 +87,7 @@
         "yt_watchtime_min": 0,
         "yt_ctr": 0,
         "score": 1.12,
-        "fetched_at": "2026-12-26T10:46:13.860202"
+        "fetched_at": "2026-12-27T10:52:39.853038"
       }
     },
     {
@@ -131,7 +131,7 @@
         "yt_watchtime_min": 0,
         "yt_ctr": 0,
         "score": 0.06,
-        "fetched_at": "2026-12-26T10:46:13.860206"
+        "fetched_at": "2026-12-27T10:52:39.853040"
       }
     },
     {
@@ -157,11 +157,11 @@
         "shares": 0,
         "comments": 0,
         "likes": 0,
-        "yt_views": 6,
+        "yt_views": 7,
         "yt_watchtime_min": 0,
         "yt_ctr": 0,
         "score": 0.01,
-        "fetched_at": "2026-12-26T10:46:13.860210"
+        "fetched_at": "2026-12-27T10:52:39.853044"
       }
     },
     {
@@ -698,6 +698,6 @@
     "benchmark_engagement": 0,
     "updated_at": null
   },
-  "last_upgraded": "2026-12-26T10:46:14.044664",
-  "last_reviewed": "2026-12-26T10:46:14.156641"
+  "last_upgraded": "2026-12-27T10:52:39.855340",
+  "last_reviewed": "2026-12-27T10:52:39.856176"
 }

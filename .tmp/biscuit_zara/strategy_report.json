@@ -1,6 +1,6 @@
 {
   "account": "biscuit_zara",
-  "generated_at": "2026-12-26T10:46:14.043428",
+  "generated_at": "2026-12-27T10:52:39.855006",
   "total_posts_scored": 4,
   "high_performers": 0,
   "medium_performers": 0,
@@ -41,7 +41,7 @@
       "score": 0.0,
       "saves": 0,
       "shares": 0,
-      "yt_views": 6
+      "yt_views": 7
     }
   ],
   "worst_5_posts": [
@@ -79,7 +79,7 @@
       "story": 0.15,
       "imperative": 0.15
     },
-    "last_analyzed": "2026-12-26T10:46:13.923788",
+    "last_analyzed": "2026-12-27T10:52:39.854362",
     "top_hooks": []
   },
   "next_strategy": {
