@@ -1,5 +1,5 @@
 # DisciplineFuel — Review Report
-Generated: 2026-12-27 18:24
+Generated: 2026-12-28 23:07
 
 > ⚠️ **ATTENTION NEEDED:** competitor_fetch, metrics_fetch
 
@@ -7,18 +7,18 @@ Generated: 2026-12-27 18:24
 - Last competitor fetch: 2026-12-21T11:14 ⚠️
 - Last IG metrics fetch: 2026-12-22T19:55 ⚠️
 - IG hashtag quota used (7d): 5 / 30 ✅
-- Consecutive failed competitor fetches: 3
+- Consecutive failed competitor fetches: 4
 
 ## Trend (Last 7 Runs)
 | Date       | Our Avg | Niche Avg | Carousel% |
 |------------|---------|-----------|-----------|
-| 2026-12-18 | 0 | 42,067 | 10% |
 | 2026-12-20 | 0 | 42,067 | 10% |
 | 2026-12-21 | 0 | 45,710 | 11% |
 | 2026-12-22 | 0 | 45,710 | 11% |
 | 2026-12-24 | 0 | 0 | 0% |
 | 2026-12-25 | 0 | 0 | 0% |
 | 2026-12-26 | 0 | 0 | 0% |
+| 2026-12-27 | 0 | 0 | 0% |
 
 ## What Changed Today
 - No significant changes this run (system is stable)
