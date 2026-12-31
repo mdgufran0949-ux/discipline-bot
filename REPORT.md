@@ -1,5 +1,5 @@
 # DisciplineFuel — Review Report
-Generated: 2026-12-30 11:08
+Generated: 2026-12-31 11:39
 
 > ⚠️ **ATTENTION NEEDED:** competitor_fetch, metrics_fetch
 
@@ -12,13 +12,13 @@ Generated: 2026-12-30 11:08
 ## Trend (Last 7 Runs)
 | Date       | Our Avg | Niche Avg | Carousel% |
 |------------|---------|-----------|-----------|
-| 2026-12-21 | 0 | 45,710 | 11% |
 | 2026-12-22 | 0 | 45,710 | 11% |
 | 2026-12-24 | 0 | 0 | 0% |
 | 2026-12-25 | 0 | 0 | 0% |
 | 2026-12-26 | 0 | 0 | 0% |
 | 2026-12-27 | 0 | 0 | 0% |
 | 2026-12-28 | 0 | 0 | 0% |
+| 2026-12-30 | 0 | 0 | 0% |
 
 ## What Changed Today
 - No significant changes this run (system is stable)
